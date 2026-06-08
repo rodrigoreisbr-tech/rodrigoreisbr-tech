@@ -19,7 +19,7 @@
 
 ### 👋 About me
 
-I lead **pre-sales / SDR operations** and build **AI-powered tools** that drive growth. With a background in **Data Engineering** (Information Systems degree + MBA in Data Engineering), I connect data, automation and AI to solve real operational problems.
+I lead **AI Engineering** that drive growth. With a background in **Data Engineering** (Information Systems degree + MBA in Data Engineering), I connect data, automation and AI to solve real operational problems.
 
 I don't treat AI as a buzzword — I use it to **generate value**: open new opportunities, bring revenue in, and give hours back to the team.
 
