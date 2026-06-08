@@ -5,10 +5,11 @@
 <img src="https://raw.githubusercontent.com/rodrigoreisbr-tech/data_science/master/img/canadaflagOK.png" alt="Language" width=30 height=20>
 </p>
 </h1>
+</div>
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=640&lines=Turning+AI+into+real+business+outcomes;More+opportunities.+More+revenue.+Less+wasted+time.;Python+%C2%B7+Data+%C2%B7+Automation+%C2%B7+AI+Agents" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=640&lines=Turning+AI+into+real+business+outcomes;More+opportunities.+Less+wasted+time.;Python+%C2%B7+Data+%C2%B7+Automation+%C2%B7+AI+Agents" alt="Typing SVG" />
   </a>
 </div>
 
@@ -23,22 +24,26 @@
 
 ### 👋 About me
 
-I lead **AI Engineering** that drive growth. With a background in **Data Engineering** (Information Systems degree + MBA in Data Engineering), I connect data, automation and AI to solve real operational problems.
+### AI Engineer | Automation Architect | Data & Systems Strategist
 
-I don't treat AI as a buzzword — I use it to **generate value**: open new opportunities, bring revenue in, and give hours back to the team.
+I build AI-powered solutions that transform operations, unlock growth, and create measurable business value.
 
-> 🧭 **My rule of thumb:** every AI project should either **make money** or **save the operation's time** — ideally both.
+With over 17 years of experience across Technology, Data, Analytics, Cloud, and Business Systems, I specialize in designing intelligent solutions that bridge the gap between business strategy and technology execution.
+
+My background combines an Information Systems degree, an MBA in Data Engineering, and hands-on experience leading digital transformation initiatives across enterprise environments, SaaS platforms, data ecosystems, and mission-critical operations.
+
+> 🧭 **My rule of thumb:** every AI project should either **make money** or **save the operation's time** ideally both.
 
 ---
 
 ### 🤖 How I use AI every day
 
-AI is part of my daily workflow — both to **develop faster** and, above all, to **create business impact**:
+AI is part of my daily workflow both to **develop faster** and, above all, to **create business impact**:
 
-- 🎯 **Generate opportunities** — AI agents that research, enrich and qualify leads automatically, feeding the pipeline with better-fit targets.
-- 💰 **Bring revenue in** — turning raw data into actionable insight and outreach that converts.
-- ⏱️ **Save the team's time** — automating repetitive pre-sales and research work that used to take hours, so people focus on closing.
-- ⚡ **Ship faster** — using AI coding assistants to prototype, build and deploy internal tools in days, not weeks.
+🎯 **Generate opportunities** AI agents that research, enrich and qualify leads automatically, feeding the pipeline with better-fit targets.
+💰 **Bring revenue in** turning raw data into actionable insight and outreach that converts.
+⏱️ **Save the team's time** automating repetitive pre-sales and research work that used to take hours, so people focus on closing.
+⚡ **Ship faster** using AI coding assistants to prototype, build and deploy internal tools in days, not weeks.
 
 ---
 
@@ -70,12 +75,13 @@ AI is part of my daily workflow — both to **develop faster** and, above all, t
 
 ---
 
-### 📊 GitHub Stats
+## 🌎 Current Mission
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rodrigoreisbr-tech&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rodrigoreisbr-tech&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-</div>
+Helping organizations leverage AI, automation, and data to scale operations, increase productivity, and build the next generation of intelligent business processes.
+
+Always exploring new ways to turn ideas into systems, data into insights, and AI into business results.
+
+---
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=rodrigoreisbr-tech&theme=tokyonight&hide_border=true" height="165" />
@@ -86,5 +92,5 @@ AI is part of my daily workflow — both to **develop faster** and, above all, t
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=rodrigoreisbr-tech&color=2F81F7&label=Profile+views" alt="profile views" />
   <br><br>
-  <i>💡 Let's turn data and AI into results — feel free to reach out.</i>
+  <i>💡 Let's turn data and AI into results feel free to reach out.</i>
 </div>
