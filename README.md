@@ -1,6 +1,10 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2980B9,100:6DD5FA&height=190&section=header&text=Rodrigo%20Reis&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Builder%20%C2%B7%20Pre-Sales%20%26%20Revenue%20Ops%20%C2%B7%20Data&descAlignY=58&descSize=18" width="100%" />
-</div>
+
+<div align='center'>
+<h1><b>Rodrigo Reis</b>
+<img src="https://raw.githubusercontent.com/rodrigoreisbr-tech/data_science/master/img/brasilflagOK.png" alt="Language" width=30 height=20>
+<img src="https://raw.githubusercontent.com/rodrigoreisbr-tech/data_science/master/img/canadaflagOK.png" alt="Language" width=30 height=20>
+</p>
+</h1>
 
 <div align="center">
   <a href="https://git.io/typing-svg">
