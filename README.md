@@ -1,96 +1,63 @@
+# Rodrigo Reis
 
-<div align='center'>
-<h1><b>Rodrigo Reis</b>
-<img src="https://raw.githubusercontent.com/rodrigoreisbr-tech/data_science/master/img/brasilflagOK.png" alt="Language" width=30 height=20>
-<img src="https://raw.githubusercontent.com/rodrigoreisbr-tech/data_science/master/img/canadaflagOK.png" alt="Language" width=30 height=20>
-</p>
-</h1>
-</div>
+**AI Solutions & Automation Engineer · Head of IT | Data & AI · Vancouver, BC**
 
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=640&lines=Turning+AI+into+real+business+outcomes;More+opportunities.+Less+wasted+time.;Python+%C2%B7+Data+%C2%B7+Automation+%C2%B7+AI+Agents" alt="Typing SVG" />
-  </a>
-</div>
+I take generative AI from idea to production for business teams, and I measure it in hours saved.
+15+ years in data and software engineering, now leading technology, data and AI at an energy company. Based in Vancouver, BC (Canadian citizen).
 
-<div align="center">
-  <a href="mailto:rodrigo.reis12@gmail.com"><img src="https://img.shields.io/badge/-Gmail-c14438?style=flat&logo=Gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/rodrigoreisbr/"><img src="https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=LinkedIn&logoColor=white" /></a>
-  <a href="https://twitter.com/Rodrigo_Rei5"><img src="https://img.shields.io/badge/-Twitter-1ca0f1?style=flat&logo=Twitter&logoColor=white" /></a>
-  <a href="https://medium.com/@rodrigo.reis12"><img src="https://img.shields.io/badge/-Medium-000?style=flat&logo=Medium&logoColor=white" /></a>
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-rodrigoreisbr-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rodrigoreisbr/)
+[![Email](https://img.shields.io/badge/Email-rodrigo.reis12%40gmail.com-c14438?style=flat&logo=gmail&logoColor=white)](mailto:rodrigo.reis12@gmail.com)
+![Location](https://img.shields.io/badge/Vancouver%2C%20BC-Canada-d52b1e?style=flat)
 
 ---
 
-### 👋 About me
+## Production AI I have shipped
 
-### AI Engineer | Automation Architect | Data & Systems Strategist
+Built as Head of IT | Data & AI at Simple Energy, an energy management company. The code belongs to the company and stays private, but I am happy to walk through the architecture, trade-offs and numbers in an interview.
 
-I build AI-powered solutions that transform operations, unlock growth, and create measurable business value.
+| System | What it does | Result | Stack |
+| --- | --- | --- | --- |
+| **AI lead enrichment** | From a company name and tax ID, an LLM workflow assembles the company profile, likely decision makers and recent news for the sales development team | Research went from **90 minutes to about 2** per batch of 3 leads, saving **more than one working week per month** | Python, OpenAI API, enrichment APIs, Streamlit |
+| **Transmission invoice validation** | Validates energy transmission invoices against grid operator data | From **21 days to a few hours**; the internal tool became a **product sold to external clients** | Python, AWS Lambda, S3, MySQL, Selenium |
+| **Meeting notes to Salesforce** | Every 30 minutes, matches recorded sales meetings to the right account and opportunity (using participant email domains to avoid transcription errors) and writes the activity | Weekly decision report; deals without an open opportunity are flagged automatically | Python, Salesforce API |
+| **Sales call QA with LLM-as-a-judge** | Scores every recorded sales development call against a fixed rubric (opening, discovery, objection handling, next step) | Weekly score, trend and coaching points per rep | Python, Anthropic Claude, Meetime API |
+| **Customer and contract 360** | Single source of truth for customers, contracts and finance, refreshed every hour from the data hub, SAP, Salesforce and the ERP | **1,004 customers and 321 contracts** in one place | Python, FastAPI, React, TypeScript, SQL |
+| **Sales performance platform** | Reconciles sales goals against invoiced revenue with dashboards and an exceptions view | Screens load in **35 to 65 ms** in production; found **68 duplicate invoices** on the way | FastAPI, React, TypeScript |
+| **Agentic operations** | Scheduled Claude agents with MCP connectors for daily briefings, inbox and meeting triage, pre-meeting research and win/loss analysis | Sales playbook built from won vs. lost deals | Anthropic Claude, Model Context Protocol (MCP) |
+| **AI First program** | Company-wide training on using AI for proposals, contracts, reporting, data analysis and customer service, with responsible use rules | Whole company trained | Workshops, playbooks |
 
-With over 17 years of experience across Technology, Data, Analytics, Cloud, and Business Systems, I specialize in designing intelligent solutions that bridge the gap between business strategy and technology execution.
+## Building in public
 
-My background combines an Information Systems degree, an MBA in Data Engineering, and hands-on experience leading digital transformation initiatives across enterprise environments, SaaS platforms, data ecosystems, and mission-critical operations.
+Open-source projects that show the same patterns with public or synthetic data. Follow along:
 
-> 🧭 **My rule of thumb:** every AI project should either **make money** or **save the operation's time** ideally both.
+- [ ] **energy-contract-copilot**: RAG agent over public energy regulation documents, built with LangGraph, exposed as an MCP server, with automated evals, tracing and cost per answer.
+- [ ] **mcp-pncp**: MCP server for Brazil's public procurement data (PNCP), so any AI assistant can search and summarize government purchases.
+- [ ] **llm-call-scoring**: LLM-as-a-judge harness for sales call quality, with synthetic transcripts, rubric versioning and agreement metrics against human scores.
+- [ ] **meeting-notes-to-crm**: agent that links meeting notes to the right CRM account and opportunity, with confidence scores and human review.
 
----
+## Earlier public work
 
-### 🤖 How I use AI every day
+| Repository | What it is |
+| --- | --- |
+| [GPT3-Question-Answering-API](https://github.com/rodrigoreisbr-tech/GPT3-Question-Answering-API) | 2023 interview-prep assistant on the OpenAI API with Streamlit, tracking tokens and cost per request |
+| [data_science](https://github.com/rodrigoreisbr-tech/data_science) | Data analysis notebooks: PySpark, pandas, data cleaning and exploratory analysis |
+| [-ifood-data-business-analyst-test](https://github.com/rodrigoreisbr-tech/-ifood-data-business-analyst-test) | iFood data analyst case: customer segmentation and campaign analysis |
 
-AI is part of my daily workflow both to **develop faster** and, above all, to **create business impact**:
+## How I work
 
-🎯 **Generate opportunities** AI agents that research, enrich and qualify leads automatically, feeding the pipeline with better-fit targets.
-💰 **Bring revenue in** turning raw data into actionable insight and outreach that converts.
-⏱️ **Save the team's time** automating repetitive pre-sales and research work that used to take hours, so people focus on closing.
-⚡ **Ship faster** using AI coding assistants to prototype, build and deploy internal tools in days, not weeks.
+1. **Start from the business pain**, not from the model. Every project needs to save time, make money, or both.
+2. **Ship a working v1 fast**, with the people who will use it.
+3. **Harden for production**: tests, monitoring, cost tracking, guardrails and human review where it matters.
+4. **Measure and teach**: report the result in hours or dollars, and train the team so the tool keeps being used.
 
----
+## Tech stack
 
-### 🛠️ Tech & Tools
+**AI:** OpenAI API · Anthropic Claude API · Claude Code · AI agents · Model Context Protocol (MCP) · prompt and context engineering · LLM evaluation
 
-**AI & Automation**
+**Engineering:** Python · SQL · TypeScript · FastAPI · Streamlit · REST APIs · PostgreSQL · SQL Server · Oracle · Docker · Git
 
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-0A0A0A?style=for-the-badge&logo=openai&logoColor=white)
+**Data and cloud:** Data pipelines (ETL/ELT) · data modeling · Power BI · PySpark · AWS (Lambda, RDS, Athena, EC2) · Microsoft Azure
 
-**Data & BI**
+**Business systems:** Salesforce · SAP · Microsoft 365
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-
-**Building**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
----
-
-## 🌎 Current Mission
-
-Helping organizations leverage AI, automation, and data to scale operations, increase productivity, and build the next generation of intelligent business processes.
-
-Always exploring new ways to turn ideas into systems, data into insights, and AI into business results.
-
----
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rodrigoreisbr-tech&theme=tokyonight&hide_border=true" height="165" />
-</div>
-
----
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=rodrigoreisbr-tech&color=2F81F7&label=Profile+views" alt="profile views" />
-  <br><br>
-  <i>💡 Let's turn data and AI into results feel free to reach out.</i>
-</div>
+**Education:** MBA in Data Engineering (FIAP) · Bachelor of Information Systems
