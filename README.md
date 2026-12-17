@@ -49,6 +49,14 @@ An MCP server over the official procurement portal (PNCP): open tenders, purchas
 - Polite client for a fragile public API (serial requests, backoff on 429, cache), honest scan metadata, CPF of individuals masked.
 - 22 offline tests replaying real API responses; CI runs them on every push.
 
+### [llm-call-scoring](https://github.com/rodrigoreisbr-tech/llm-call-scoring): can an LLM grade sales calls like a coach?
+
+An LLM-as-a-judge harness with versioned rubrics, verified evidence quotes and agreement metrics against labeled calls.
+
+- **Weighted kappa 0.88, 98% within one level** of the reference; the judge's bias went from +0.31 to +0.01 levels with an anchored rubric.
+- A better rubric lifted the small model above the large one on the old rubric, at 58% of the cost.
+- Error analysis found that 5 of 8 large misses were label errors, fixed with an audit trail. 17 offline tests; CI recomputes the published metrics.
+
 ### [AI Content Engine](https://github.com/rodrigoreisbr-tech/ai-content-engine): production LLM content pipeline
 
 Turns technology news into original bilingual articles and LinkedIn posts, unattended, since April 2026.
@@ -107,7 +115,7 @@ The same patterns as the private work, rebuilt with public or synthetic data:
 
 - [x] **[energy-contract-copilot](https://github.com/rodrigoreisbr-tech/energy-contract-copilot)**: RAG agent over public energy regulation, built with LangGraph, exposed as an MCP server, with evals and cost per answer.
 - [x] **[mcp-pncp](https://github.com/rodrigoreisbr-tech/mcp-pncp)**: MCP server for Brazil's public procurement data (PNCP), so any AI assistant can search and summarize government purchases.
-- [ ] **llm-call-scoring**: LLM-as-a-judge harness for sales call quality, with rubric versioning and agreement metrics against human scores.
+- [x] **[llm-call-scoring](https://github.com/rodrigoreisbr-tech/llm-call-scoring)**: LLM-as-a-judge for sales call quality, with versioned rubrics, verified evidence and agreement metrics.
 - [ ] **meeting-notes-to-crm**: agent that links meeting notes to the right CRM account and opportunity, with confidence scores and human review.
 
 ## Tech stack
