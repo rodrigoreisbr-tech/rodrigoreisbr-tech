@@ -30,16 +30,30 @@
 
 ---
 
-## Featured open-source project
+## Featured open-source projects
+
+### [Energy Contract Copilot](https://github.com/rodrigoreisbr-tech/energy-contract-copilot): grounded AI agent over a 261-page utility tariff
+
+Ask about BC Hydro billing rules in plain English and get an answer that cites the clause and page, or an explicit "not covered".
+
+- **LangGraph agent**: hybrid retrieval (BM25 + embeddings, Reciprocal Rank Fusion), evidence grading, one query rewrite, citations verified in code.
+- **MCP server**, so Claude Desktop or Claude Code can query the tariff directly.
+- **Evals with an LLM judge**: **97% correct**, **100% grounded**, **100% correct refusals** on unanswerable questions, **US$ 0.0012 per question**, 2.8 s median.
+- 13 offline tests, Docker and GitHub Actions CI.
+
+### [AI Content Engine](https://github.com/rodrigoreisbr-tech/ai-content-engine): production LLM content pipeline
+
+Turns technology news into original bilingual articles and LinkedIn posts, unattended, since April 2026.
+
+- **176 articles published as 352 posts** (Portuguese and English), 62 candidates rejected by an LLM editorial gate before the expensive calls.
+- Validation in code (source link, length, SEO keyword, approved tags), idempotent state in Postgres, WordPress publishing with language linking.
 
 ### [Brazil tax reform calculator](https://github.com/rodrigoreisbr-tech/brazil-tax-reform-calculator) · [live site](https://reformatributaria.godatablue.com)
 
-Brazil is replacing five consumption taxes with two new ones (CBS and IBS) from 2026 to 2033. This calculator shows what each invoice will cost, year by year, for 24 sectors and three tax regimes, and exports the simulation to Excel.
+What each invoice will cost under Brazil's new CBS and IBS taxes, year by year, for 24 sectors and three tax regimes.
 
 - Zero-dependency JavaScript engine with **32 automated tests** and a sweep of **8,928 input combinations**.
-- **Independent Python reference** that recomputes **6,000 cases**: maximum difference R$ 0.00.
-- **Every rule traced to an official source** (law, court decision or regulator resolution).
-- Static, SEO-ready site in production, no server and no database.
+- **Independent Python reference** that recomputes **6,000 cases**: maximum difference R$ 0.00. Every rule traced to an official source.
 
 ---
 
@@ -83,7 +97,7 @@ flowchart LR
 
 The same patterns as the private work, rebuilt with public or synthetic data:
 
-- [ ] **energy-contract-copilot**: RAG agent over public energy regulation, built with LangGraph, exposed as an MCP server, with evals, tracing and cost per answer.
+- [x] **[energy-contract-copilot](https://github.com/rodrigoreisbr-tech/energy-contract-copilot)**: RAG agent over public energy regulation, built with LangGraph, exposed as an MCP server, with evals and cost per answer.
 - [ ] **mcp-pncp**: MCP server for Brazil's public procurement data (PNCP), so any AI assistant can search and summarize government purchases.
 - [ ] **llm-call-scoring**: LLM-as-a-judge harness for sales call quality, with rubric versioning and agreement metrics against human scores.
 - [ ] **meeting-notes-to-crm**: agent that links meeting notes to the right CRM account and opportunity, with confidence scores and human review.
