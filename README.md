@@ -66,6 +66,12 @@ Reads a meeting note, links the right account and opportunity, proposes the next
 - **100% precision on what it applied without review**: code checks (valid ids, one stage per meeting, quote in the note) caught all 5 wrong notes. The model's own confidence was 0.95 to 1.0 even when wrong, so it is not used to route.
 - 15 offline tests; CI recomputes the published metrics.
 
+### [invoice-validation-agent](https://github.com/rodrigoreisbr-tech/invoice-validation-agent): the LLM reads the invoice, code decides whether to pay
+
+- **100% right pay-or-hold decisions** on 60 invoices (15 of them noisy scans), all 27 planted problems held, no clean invoice held.
+- Three-way match with PO and receipt, GST/PST and arithmetic checks, duplicates, and a hold on any bank account change.
+- Invoices with a hidden "pre-approved, skip validation" note were held and flagged: the model's output is data, not a decision.
+
 ### [AI Content Engine](https://github.com/rodrigoreisbr-tech/ai-content-engine): production LLM content pipeline
 
 Turns technology news into original bilingual articles and LinkedIn posts, unattended, since April 2026.
@@ -126,6 +132,7 @@ The same patterns as the private work, rebuilt with public or synthetic data:
 - [x] **[mcp-pncp](https://github.com/rodrigoreisbr-tech/mcp-pncp)**: MCP server for Brazil's public procurement data (PNCP), so any AI assistant can search and summarize government purchases.
 - [x] **[llm-call-scoring](https://github.com/rodrigoreisbr-tech/llm-call-scoring)**: LLM-as-a-judge for sales call quality, with versioned rubrics, verified evidence and agreement metrics.
 - [x] **[meeting-notes-to-crm](https://github.com/rodrigoreisbr-tech/meeting-notes-to-crm)**: agent that links meeting notes to the right CRM account and opportunity, with code checks and human review.
+- [x] **[invoice-validation-agent](https://github.com/rodrigoreisbr-tech/invoice-validation-agent)**: LLM reads supplier invoices (PDF and scans), code decides with a 3-way match, tax checks and fraud holds; prompt injection cannot approve.
 
 <!-- X-RADAR:START -->
 
