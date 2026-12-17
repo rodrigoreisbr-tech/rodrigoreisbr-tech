@@ -4,6 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com/?font=Inter&weight=500&size=20&duration=3200&pause=900&color=1F6FEB&center=true&vCenter=true&width=620&lines=I+take+generative+AI+from+idea+to+production.;Measured+in+hours+saved%2C+not+in+demos.;15%2B+years+in+data+and+software+engineering." alt="I take generative AI from idea to production, measured in hours saved." />
 
+[![Website](https://img.shields.io/badge/Website-godatablue.com-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.godatablue.com/en/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-rodrigoreisbr-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rodrigoreisbr/)
 [![X](https://img.shields.io/badge/X-@Rodrigo__Rei5-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Rodrigo_Rei5)
 [![Email](https://img.shields.io/badge/Email-Get%20in%20touch-c14438?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rodrigo.reis12@gmail.com)
