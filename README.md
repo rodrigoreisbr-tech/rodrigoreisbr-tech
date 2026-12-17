@@ -41,6 +41,14 @@ Ask about BC Hydro billing rules in plain English and get an answer that cites t
 - **Evals with an LLM judge**: **97% correct**, **100% grounded**, **100% correct refusals** on unanswerable questions, **US$ 0.0012 per question**, 2.8 s median.
 - 13 offline tests, Docker and GitHub Actions CI.
 
+### [mcp-pncp](https://github.com/rodrigoreisbr-tech/mcp-pncp): Brazil's public procurement inside Claude
+
+An MCP server over the official procurement portal (PNCP): open tenders, purchases, contracts and spending by topic, asked in plain language.
+
+- Six tools, one-line install with `uvx`, no API key.
+- Polite client for a fragile public API (serial requests, backoff on 429, cache), honest scan metadata, CPF of individuals masked.
+- 22 offline tests replaying real API responses; CI runs them on every push.
+
 ### [AI Content Engine](https://github.com/rodrigoreisbr-tech/ai-content-engine): production LLM content pipeline
 
 Turns technology news into original bilingual articles and LinkedIn posts, unattended, since April 2026.
@@ -98,7 +106,7 @@ flowchart LR
 The same patterns as the private work, rebuilt with public or synthetic data:
 
 - [x] **[energy-contract-copilot](https://github.com/rodrigoreisbr-tech/energy-contract-copilot)**: RAG agent over public energy regulation, built with LangGraph, exposed as an MCP server, with evals and cost per answer.
-- [ ] **mcp-pncp**: MCP server for Brazil's public procurement data (PNCP), so any AI assistant can search and summarize government purchases.
+- [x] **[mcp-pncp](https://github.com/rodrigoreisbr-tech/mcp-pncp)**: MCP server for Brazil's public procurement data (PNCP), so any AI assistant can search and summarize government purchases.
 - [ ] **llm-call-scoring**: LLM-as-a-judge harness for sales call quality, with rubric versioning and agreement metrics against human scores.
 - [ ] **meeting-notes-to-crm**: agent that links meeting notes to the right CRM account and opportunity, with confidence scores and human review.
 
