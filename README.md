@@ -5,6 +5,7 @@
 <img src="https://readme-typing-svg.demolab.com/?font=Inter&weight=500&size=20&duration=3200&pause=900&color=1F6FEB&center=true&vCenter=true&width=620&lines=I+take+generative+AI+from+idea+to+production.;Measured+in+hours+saved%2C+not+in+demos.;15%2B+years+in+data+and+software+engineering." alt="I take generative AI from idea to production, measured in hours saved." />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-rodrigoreisbr-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rodrigoreisbr/)
+[![X](https://img.shields.io/badge/X-@Rodrigo__Rei5-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Rodrigo_Rei5)
 [![Email](https://img.shields.io/badge/Email-Get%20in%20touch-c14438?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rodrigo.reis12@gmail.com)
 ![Vancouver](https://img.shields.io/badge/Vancouver%2C%20BC-Canadian%20citizen-d52b1e?style=for-the-badge)
 
@@ -125,6 +126,18 @@ The same patterns as the private work, rebuilt with public or synthetic data:
 - [x] **[mcp-pncp](https://github.com/rodrigoreisbr-tech/mcp-pncp)**: MCP server for Brazil's public procurement data (PNCP), so any AI assistant can search and summarize government purchases.
 - [x] **[llm-call-scoring](https://github.com/rodrigoreisbr-tech/llm-call-scoring)**: LLM-as-a-judge for sales call quality, with versioned rubrics, verified evidence and agreement metrics.
 - [x] **[meeting-notes-to-crm](https://github.com/rodrigoreisbr-tech/meeting-notes-to-crm)**: agent that links meeting notes to the right CRM account and opportunity, with code checks and human review.
+
+<!-- X-RADAR:START -->
+
+## Latest on X
+
+- **Dec 17** · Bitcoin devs are sketching a protocol for home miners to mine directly with their own Core node. If this sticks, small operators get more control and privacy, less reliance on… [Read on X](https://x.com/Rodrigo_Rei5/status/2133655558381281648)
+- **Dec 17** · Datasette now lets agents suggest data enrichments. AI can automate data cleaning steps like geocoding or regex extraction. Less manual work for anyone building on top of tabular… [Read on X](https://x.com/Rodrigo_Rei5/status/2133655559371182328)
+- **Dec 17** · Bitcoin's next mining difficulty adjustment is set for just +0.69 percent. Almost no change means the network's hashrate is steady. For miners, this signals a rare period of… [Read on X](https://x.com/Rodrigo_Rei5/status/2133655555722129533)
+
+Short takes on AI in production, a few times a day: [@Rodrigo_Rei5](https://x.com/Rodrigo_Rei5)
+
+<!-- X-RADAR:END -->
 
 ## Tech stack
 
