@@ -57,6 +57,14 @@ An LLM-as-a-judge harness with versioned rubrics, verified evidence quotes and a
 - A better rubric lifted the small model above the large one on the old rubric, at 58% of the cost.
 - Error analysis found that 5 of 8 large misses were label errors, fixed with an audit trail. 17 offline tests; CI recomputes the published metrics.
 
+### [meeting-notes-to-crm](https://github.com/rodrigoreisbr-tech/meeting-notes-to-crm): an agent that updates the CRM, and knows when to ask
+
+Reads a meeting note, links the right account and opportunity, proposes the next step, stage and deal size as an explicit changeset, and routes risky changes to a person.
+
+- **100% of 60 notes linked correctly** with gpt-4.1, including look-alike company names and customers on personal e-mail; keyword rules alone get 72%.
+- **100% precision on what it applied without review**: code checks (valid ids, one stage per meeting, quote in the note) caught all 5 wrong notes. The model's own confidence was 0.95 to 1.0 even when wrong, so it is not used to route.
+- 15 offline tests; CI recomputes the published metrics.
+
 ### [AI Content Engine](https://github.com/rodrigoreisbr-tech/ai-content-engine): production LLM content pipeline
 
 Turns technology news into original bilingual articles and LinkedIn posts, unattended, since April 2026.
@@ -116,7 +124,7 @@ The same patterns as the private work, rebuilt with public or synthetic data:
 - [x] **[energy-contract-copilot](https://github.com/rodrigoreisbr-tech/energy-contract-copilot)**: RAG agent over public energy regulation, built with LangGraph, exposed as an MCP server, with evals and cost per answer.
 - [x] **[mcp-pncp](https://github.com/rodrigoreisbr-tech/mcp-pncp)**: MCP server for Brazil's public procurement data (PNCP), so any AI assistant can search and summarize government purchases.
 - [x] **[llm-call-scoring](https://github.com/rodrigoreisbr-tech/llm-call-scoring)**: LLM-as-a-judge for sales call quality, with versioned rubrics, verified evidence and agreement metrics.
-- [ ] **meeting-notes-to-crm**: agent that links meeting notes to the right CRM account and opportunity, with confidence scores and human review.
+- [x] **[meeting-notes-to-crm](https://github.com/rodrigoreisbr-tech/meeting-notes-to-crm)**: agent that links meeting notes to the right CRM account and opportunity, with code checks and human review.
 
 ## Tech stack
 
