@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0b1f3a,100:1f6feb&text=Rodrigo%20Reis&fontColor=ffffff&fontSize=52&fontAlignY=36&desc=AI%20Solutions%20%26%20Automation%20Engineer%20%C2%B7%20Head%20of%20IT%20%7C%20Data%20%26%20AI&descSize=17&descAlignY=58" width="100%" alt="Rodrigo Reis, AI Solutions and Automation Engineer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0b1f3a,100:1f6feb&text=Rodrigo%20Reis&fontColor=ffffff&fontSize=52&fontAlignY=36&desc=AI%20Solutions%20and%20Automation%20Engineer%20%C2%B7%20Head%20of%20IT%2C%20Data%20and%20AI&descSize=17&descAlignY=58" width="100%" alt="Rodrigo Reis, AI Solutions and Automation Engineer" />
 
 <div align="center">
 
