@@ -139,9 +139,9 @@ The same patterns as the private work, rebuilt with public or synthetic data:
 
 ## Latest on X
 
+- **Dec 18** · Nine Bitcoin developers just called for post-quantum signatures to be a top priority. The risk: quantum computers could break current cryptography. Early planning matters for… [Read on X](https://x.com/Rodrigo_Rei5/status/2133928171162710427)
 - **Dec 17** · Bitcoin devs are sketching a protocol for home miners to mine directly with their own Core node. If this sticks, small operators get more control and privacy, less reliance on… [Read on X](https://x.com/Rodrigo_Rei5/status/2133655558381281648)
 - **Dec 17** · Datasette now lets agents suggest data enrichments. AI can automate data cleaning steps like geocoding or regex extraction. Less manual work for anyone building on top of tabular… [Read on X](https://x.com/Rodrigo_Rei5/status/2133655559371182328)
-- **Dec 17** · Bitcoin's next mining difficulty adjustment is set for just +0.69 percent. Almost no change means the network's hashrate is steady. For miners, this signals a rare period of… [Read on X](https://x.com/Rodrigo_Rei5/status/2133655555722129533)
 
 Short takes on AI in production, a few times a day: [@Rodrigo_Rei5](https://x.com/Rodrigo_Rei5)
 
