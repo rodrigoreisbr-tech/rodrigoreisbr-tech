@@ -139,9 +139,9 @@ The same patterns as the private work, rebuilt with public or synthetic data:
 
 ## Latest on X
 
+- **Dec 19** · So now the chatbot is not the star employee. It is just the intern with a nice voice. Why AI interface infrastructure is becoming the workflow layer, with governed APIs and… [Read on X](https://x.com/Rodrigo_Rei5/status/2134374189352227193)
 - **Dec 19** · Bank apps used to be the front door. Now they’re just the room with the snacks. See how AI banking agents are becoming the new interface, and why controls have to come before… [Read on X](https://x.com/Rodrigo_Rei5/status/2134334440029757747)
 - **Dec 18** · Nine Bitcoin developers just called for post-quantum signatures to be a top priority. The risk: quantum computers could break current cryptography. Early planning matters for… [Read on X](https://x.com/Rodrigo_Rei5/status/2133928171162710427)
-- **Dec 17** · Bitcoin devs are sketching a protocol for home miners to mine directly with their own Core node. If this sticks, small operators get more control and privacy, less reliance on… [Read on X](https://x.com/Rodrigo_Rei5/status/2133655558381281648)
 
 Short takes on AI in production, a few times a day: [@Rodrigo_Rei5](https://x.com/Rodrigo_Rei5)
 
