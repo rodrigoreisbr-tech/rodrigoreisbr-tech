@@ -12,6 +12,13 @@
 
 </div>
 
+> [!TIP]
+> **Not technical? Start with the [AI Leadership Lab](https://rodrigoreisbr-tech.github.io/ai-leadership-lab/en/).**
+> It is the easiest way to see how I work: four AI decisions explained with one-minute videos, a demo you can click and a short PDF. It opens in the browser, with no code to read and nothing to install.
+>
+> **Não é da área técnica? Comece pelo [AI Leadership Lab em português](https://rodrigoreisbr-tech.github.io/ai-leadership-lab/pt/).**
+> É o jeito mais fácil de ver como eu trabalho: quatro decisões com IA explicadas em vídeos de um minuto, uma demonstração para clicar e um PDF curto. Abre no navegador, sem código para ler e sem nada para instalar.
+
 ### About me
 
 - Head of IT | Data & AI at an energy management company, leading technology, data and AI.
